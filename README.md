@@ -93,7 +93,7 @@ Phishing
 
 Input:
 
-The meeting has been scheduled for tomorrow at 10 AM.
+The meeting has been scheduled for tomorrow at 10 AM
 
 Output:
 
