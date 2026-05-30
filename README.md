@@ -113,6 +113,6 @@ Safe
 
 ## 👨‍💻 Author
 
-Irfan Ahmed
+Irfan Ahammad
 
 Cybersecurity & AI Enthusiast
